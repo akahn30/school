@@ -1,0 +1,7 @@
+course_id,course,assignment_id,title,due,possible,earned,status,category,feedback
+C1,Algebra,A1,Quiz 1,2026-10-20,20,12,graded,quiz,Sign errors
+C1,Algebra,A2,Quiz 2,2026-11-20,20,17,graded,quiz,
+C1,Algebra,A3,HW 5,2026-12-04,10,,,homework,
+C2,English,E1,Essay 1,2026-10-25,50,35,graded,essay,Weak thesis
+C2,English,E2,Essay 2,2026-11-25,50,44,graded,essay,
+C2,English,E3,Reading quiz,2026-12-10,10,,,quiz,
