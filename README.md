@@ -1,5 +1,10 @@
 # Mustang Compass
 
+<p align="center">
+  <img src="docs/branding/hero-dark.svg#gh-dark-mode-only" alt="Mustang Compass — A local view of academic progress." width="100%">
+  <img src="docs/branding/hero-light.svg#gh-light-mode-only" alt="Mustang Compass — A local view of academic progress." width="100%">
+</p>
+
 **Know where you stand. Choose where you go.**
 
 A student-owned, local-first academic tracker in `akahn30/school` for importing grades, checking trends and missing work, and keeping data on your own machine.
@@ -7,6 +12,8 @@ A student-owned, local-first academic tracker in `akahn30/school` for importing 
 > **Independent Student Project:** Not affiliated with, endorsed by, or operated by any school or third-party vendor. No school logos or trademarks are used.
 
 ---
+
+[Quick start](#quick-start) · [Commands](#common-cli-commands) · [Limitations](#status--limitations) · [Artwork](docs/branding/README.md)
 
 ## Key Principles
 
@@ -44,3 +51,4 @@ python cli.py report
 - CSV exports may require `--map` depending on column headers, and full database encryption requires `sqlcipher3` or OS-level disk encryption.
 
 See [SECURITY.md](SECURITY.md) and [IT_BRIEF.md](IT_BRIEF.md) for privacy and security details.
+
