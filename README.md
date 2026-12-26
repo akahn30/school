@@ -1,5 +1,9 @@
 # Mustang Compass
 
+## Start here
+
+Follow [Quick Start](#quick-start) to try the tracker with the included sample CSV. [Common CLI Commands](#common-cli-commands) lists the available tasks. Use sample data when sharing examples.
+
 **Know where you stand. Choose where you go.**
 
 A student-owned, local-first academic tracker in `akahn30/school` for importing grades, checking trends and missing work, and keeping data on your own machine.
