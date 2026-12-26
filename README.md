@@ -1,23 +1,18 @@
 # Mustang Compass
 
-## Start here
+**A local academic tracker for reviewing grade trends and missing work.** Import a CSV, review the resulting standings and keep study notes alongside your own records.
 
-Follow [Quick Start](#quick-start) to try the tracker with the included sample CSV. [Common CLI Commands](#common-cli-commands) lists the available tasks. Use sample data when sharing examples.
+[Try the sample](#quick-start) · [Command reference](#common-cli-commands) · [Limitations](#status--limitations)
 
-**Know where you stand. Choose where you go.**
+> Independent student project. It is not affiliated with, endorsed by or operated by a school or third-party vendor.
 
-A student-owned, local-first academic tracker in `akahn30/school` for importing grades, checking trends and missing work, and keeping data on your own machine.
+## A first session
 
-> **Independent Student Project:** Not affiliated with, endorsed by, or operated by any school or third-party vendor. No school logos or trademarks are used.
+1. Preview the included sample CSV with the dry-run command.
+2. Import it locally when you are ready.
+3. Run the report to inspect standings, trends and missing assignments.
 
----
-
-## Key Principles
-
-- **Local & Read-Only:** Keeps academic records on your computer without writing back to school portals.
-- **Separate Notes:** Keeps school grade data separate from study notes and mistake tags.
-- **Portable & Deletable:** Supports JSON export and local deletion (`delete --yes`) anytime.
-- **Optional AI:** Gemini (`ask`) stays disabled unless explicitly configured with an API key under appropriate school and parent approval.
+The summaries are local point-based estimates. Check official records for authoritative grades.
 
 ## Quick Start
 
